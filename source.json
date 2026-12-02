@@ -1,0 +1,162 @@
+{
+  "title": "High Street Health | Registered Business Churn",
+  "subtitle": "UK business demography, retail context and regional benchmarks",
+  "limitations": "Business births and deaths represent enterprises on the IDBR, not premises openings and closures. Retail includes online businesses. The regional table covers all industries, while the national sector table covers UK-wide retail and hospitality separately. Neither tracks individual town centres, vacancies or footfall. 2024 and 2025 national death counts are provisional.",
+  "sources": [
+    "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+  ],
+  "expected": 21,
+  "series": [
+    [
+      "UK birth rate minus death rate",
+      "UK, all industries",
+      "percentage-point gap",
+      [
+        [
+          "2020",
+          11.5,
+          10.4,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "2021",
+          12.4,
+          11.2,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "2022",
+          11.5,
+          11.9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "2023",
+          11,
+          10.8,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "2024",
+          11.1,
+          9.9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "2025",
+          11.3,
+          9.4,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ]
+      ]
+    ],
+    [
+      "2025 birth rate minus death rate",
+      "UK regions/countries, all industries",
+      "percentage-point gap",
+      [
+        [
+          "North East",
+          12.4,
+          10.1,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "North West",
+          12.2,
+          9.9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "Yorkshire and The Humber",
+          11.4,
+          9.6,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "East Midlands",
+          11,
+          9.6,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "West Midlands",
+          11.5,
+          10.1,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "East",
+          10.7,
+          9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "London",
+          12.7,
+          9.9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "South East",
+          10.4,
+          8.8,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "South West",
+          9.6,
+          8.7,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "Wales",
+          10.4,
+          9,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "Scotland",
+          10.8,
+          9.1,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "Northern Ireland",
+          9.1,
+          7.6,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ]
+      ]
+    ],
+    [
+      "2025 birth rate minus death rate",
+      "UK sectors",
+      "percentage-point gap",
+      [
+        [
+          "Retail",
+          11.8,
+          10.3,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "Accommodation and food services",
+          15.1,
+          12.7,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ],
+        [
+          "All industries",
+          11.3,
+          9.4,
+          "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/2025"
+        ]
+      ]
+    ]
+  ],
+  "findings": [
+    "The 2025 UK retail business birth rate exceeded the death rate by 1.5 percentage points (11.8% minus 10.3%). This does not prove town centres improved.",
+    "The same-year UK all-industry gap was 1.9 percentage points; regional gaps use all industries, not retail only."
+  ]
+}
